@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "playerImg": "https://i.ibb.co.com/mVcrw8mL/download.jpg",
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerRole": "All-Rounder",
+    "rating": 9.5,
+    "bowlingHand": "Left-arm orthodox",
+    "battingHand": "Left-hand bat",
+    "price": "2.5 Cr"
+  },
+  {
+    "id": 2,
+    "playerImg": "https://i.ibb.co.com/mVcrw8mL/download.jpg",
+    "playerName": "Tamim Iqbal",
+    "playerCountry": "Bangladesh",
+    "playerRole": "Batsman",
+    "rating": 8.7,
+    "bowlingHand": "Right-arm medium",
+    "battingHand": "Left-hand bat",
+    "price": "1.8 Cr"
+  },
+  {
+    "id": 3,
+    "playerImg": "https://i.ibb.co.com/mVcrw8mL/download.jpg",
+    "playerName": "Mushfiqur Rahim",
+    "playerCountry": "Bangladesh",
+    "playerRole": "Wicketkeeper",
+    "rating": 8.9,
+    "bowlingHand": "Right-arm offbreak",
+    "battingHand": "Right-hand bat",
+    "price": "2 Cr"
+  },
+  {
+    "id": 4,
+    "playerImg": "https://i.ibb.co.com/mVcrw8mL/download.jpg",
+    "playerName": "Mahmudullah Riyad",
+    "playerCountry": "Bangladesh",
+    "playerRole": "All-Rounder",
+    "rating": 8.4,
+    "bowlingHand": "Right-arm offbreak",
+    "battingHand": "Right-hand bat",
+    "price": "1.5 Cr"
+  },
+  {
+    "id": 5,
+    "playerImg": "https://i.ibb.co.com/mVcrw8mL/download.jpg",
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playerRole": "Bowler",
+    "rating": 9.0,
+    "bowlingHand": "Left-arm fast-medium",
+    "battingHand": "Left-hand bat",
+    "price": "2.2 Cr"
+  },
+  {
+    "id": 6,
+    "playerImg": "https://i.ibb.co.com/mVcrw8mL/download.jpg",
+    "playerName": "Taskin Ahmed",
+    "playerCountry": "Bangladesh",
+    "playerRole": "Bowler",
+    "rating": 8.3,
+    "bowlingHand": "Right-arm fast",
+    "battingHand": "Right-hand bat",
+    "price": "1.6 Cr"
+  },
+  {
+    "id": 7,
+    "playerImg": "https://i.ibb.co.com/mVcrw8mL/download.jpg",
+    "playerName": "Litton Das",
+    "playerCountry": "Bangladesh",
+    "playerRole": "Wicketkeeper",
+    "rating": 8.6,
+    "bowlingHand": "Right-arm offbreak",
+    "battingHand": "Right-hand bat",
+    "price": "1.7 Cr"
+  },
+  {
+    "id": 8,
+    "playerImg": "https://i.ibb.co.com/mVcrw8mL/download.jpg",
+    "playerName": "Afif Hossain",
+    "playerCountry": "Bangladesh",
+    "playerRole": "All-Rounder",
+    "rating": 8.1,
+    "bowlingHand": "Right-arm offbreak",
+    "battingHand": "Left-hand bat",
+    "price": "1.2 Cr"
+  },
+  {
+    "id": 9,
+    "playerImg": "https://i.ibb.co.com/mVcrw8mL/download.jpg",
+    "playerName": "Mehedi Hasan Miraz",
+    "playerCountry": "Bangladesh",
+    "playerRole": "All-Rounder",
+    "rating": 8.4,
+    "bowlingHand": "Right-arm offbreak",
+    "battingHand": "Right-hand bat",
+    "price": "1.5 Cr"
+  },
+  {
+    "id": 10,
+    "playerImg": "https://i.ibb.co.com/mVcrw8mL/download.jpg",
+    "playerName": "Nasir Hossain",
+    "playerCountry": "Bangladesh",
+    "playerRole": "All-Rounder",
+    "rating": 7.8,
+    "bowlingHand": "Right-arm offbreak",
+    "battingHand": "Right-hand bat",
+    "price": "1 Cr"
+  },
+  {
+    "id": 11,
+    "playerImg": "https://i.ibb.co.com/mVcrw8mL/download.jpg",
+    "playerName": "Sabbir Rahman",
+    "playerCountry": "Bangladesh",
+    "playerRole": "Batsman",
+    "rating": 7.6,
+    "bowlingHand": "Right-arm medium",
+    "battingHand": "Right-hand bat",
+    "price": "0.9 Cr"
+  },
+  {
+    "id": 12,
+    "playerImg": "https://i.ibb.co.com/mVcrw8mL/download.jpg",
+    "playerName": "Rubel Hossain",
+    "playerCountry": "Bangladesh",
+    "playerRole": "Bowler",
+    "rating": 7.9,
+    "bowlingHand": "Right-arm fast",
+    "battingHand": "Right-hand bat",
+    "price": "1.1 Cr"
+  }
+]
