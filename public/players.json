@@ -8,7 +8,7 @@
     "rating": 9.5,
     "bowlingHand": "Left-arm orthodox",
     "battingHand": "Left-hand bat",
-    "price": "2.5 Cr"
+    "price": "2.5 "
   },
   {
     "id": 2,
@@ -19,7 +19,7 @@
     "rating": 8.7,
     "bowlingHand": "Right-arm medium",
     "battingHand": "Left-hand bat",
-    "price": "1.8 Cr"
+    "price": "1.8 "
   },
   {
     "id": 3,
@@ -30,7 +30,7 @@
     "rating": 8.9,
     "bowlingHand": "Right-arm offbreak",
     "battingHand": "Right-hand bat",
-    "price": "2 Cr"
+    "price": "2 "
   },
   {
     "id": 4,
@@ -41,7 +41,7 @@
     "rating": 8.4,
     "bowlingHand": "Right-arm offbreak",
     "battingHand": "Right-hand bat",
-    "price": "1.5 Cr"
+    "price": "1.5 "
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
     "rating": 9.0,
     "bowlingHand": "Left-arm fast-medium",
     "battingHand": "Left-hand bat",
-    "price": "2.2 Cr"
+    "price": "2.2 "
   },
   {
     "id": 6,
@@ -63,7 +63,7 @@
     "rating": 8.3,
     "bowlingHand": "Right-arm fast",
     "battingHand": "Right-hand bat",
-    "price": "1.6 Cr"
+    "price": "1.6 "
   },
   {
     "id": 7,
@@ -74,7 +74,7 @@
     "rating": 8.6,
     "bowlingHand": "Right-arm offbreak",
     "battingHand": "Right-hand bat",
-    "price": "1.7 Cr"
+    "price": "1.7 "
   },
   {
     "id": 8,
@@ -85,7 +85,7 @@
     "rating": 8.1,
     "bowlingHand": "Right-arm offbreak",
     "battingHand": "Left-hand bat",
-    "price": "1.2 Cr"
+    "price": "1.2 "
   },
   {
     "id": 9,
@@ -96,7 +96,7 @@
     "rating": 8.4,
     "bowlingHand": "Right-arm offbreak",
     "battingHand": "Right-hand bat",
-    "price": "1.5 Cr"
+    "price": "1.5 "
   },
   {
     "id": 10,
@@ -107,7 +107,7 @@
     "rating": 7.8,
     "bowlingHand": "Right-arm offbreak",
     "battingHand": "Right-hand bat",
-    "price": "1 Cr"
+    "price": "1 "
   },
   {
     "id": 11,
@@ -118,7 +118,7 @@
     "rating": 7.6,
     "bowlingHand": "Right-arm medium",
     "battingHand": "Right-hand bat",
-    "price": "0.9 Cr"
+    "price": "0.9 "
   },
   {
     "id": 12,
@@ -129,6 +129,6 @@
     "rating": 7.9,
     "bowlingHand": "Right-arm fast",
     "battingHand": "Right-hand bat",
-    "price": "1.1 Cr"
+    "price": "1.1 "
   }
 ]

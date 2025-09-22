@@ -3,7 +3,7 @@ import React from 'react';
 const SelectedPlayers = () => {
     return (
         <div>
-            <h2>H</h2>
+            <h2>Helo</h2>
         </div>
     );
 };

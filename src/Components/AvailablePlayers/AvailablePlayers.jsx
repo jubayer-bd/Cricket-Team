@@ -1,9 +1,19 @@
 import React, { use } from "react";
 
-const AvailablePlayer = ({ fecthPromise }) => {
-  const promise = use(fecthPromise);
-  console.log(promise);
-  return <div></div>;
+import AvailablePlayer from "./AvailablePlayer";
+
+const AvailablePlayers = ({ fecthPromise }) => {
+  const players = use(fecthPromise);
+
+  return (
+    <div className="max-w-11/12 mx-auto  ">
+      <div className=" max-w-11/12 mx-auto mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-6 ">
+        {players.map((player, index) => (
+          <AvailablePlayer key={index} player={player}></AvailablePlayer>
+        ))}
+      </div>
+    </div>
+  );
 };
 
-export default AvailablePlayer;
+export default AvailablePlayers;
