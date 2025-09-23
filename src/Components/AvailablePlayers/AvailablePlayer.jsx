@@ -31,7 +31,7 @@ const AvailablePlayer = ({
 
     // ✅ update parent states
     setAvailableBalance((availableBalance - playerPrice).toFixed(2));
-    setPurchasedPlayers([...purchasedPlayers, playerData]);
+    setPurchasedPlayers([playerData, ...purchasedPlayers]);
   };
 
   return (
